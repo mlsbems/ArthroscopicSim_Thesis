@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="UR5_URDF">
+  <link
+    name="baseL">
+    <inertial>
+      <origin
+        xyz="1.44521518032107E-05 0.000908401145659428 0.0638486068266311"
+        rpy="0 0 0" />
+      <mass
+        value="3.99998051119673" />
+      <inertia
+        ixx="0.00732064598257161"
+        ixy="5.23563356009754E-07"
+        ixz="-3.44816564151474E-06"
+        iyy="0.0075954245174735"
+        iyz="-0.000134499038044127"
+        izz="0.00969451496699643" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/baseL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/baseCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="shoulderL">
+    <inertial>
+      <origin
+        xyz="-1.49168661456519E-07 0.0648784224908011 0.010911055002416"
+        rpy="0 0 0" />
+      <mass
+        value="3.76085461026103" />
+      <inertia
+        ixx="0.00917970353641129"
+        ixy="9.61259291484844E-08"
+        ixz="-1.75611494374641E-07"
+        iyy="0.00781857135457664"
+        iyz="0.000221755301434794"
+        izz="0.00806459368220693" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/shoulderL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/shoulderCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="shoulderJ"
+    type="revolute">
+    <origin
+      xyz="0 0 0.097739"
+      rpy="1.5708 0 0" />
+    <parent
+      link="baseL" />
+    <child
+      link="shoulderL" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-6.2832"
+      upper="6.2832"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="armL">
+    <inertial>
+      <origin
+        xyz="1.95152353391043E-06 -0.212492617373388 0.0644320248196201"
+        rpy="0 0 0" />
+      <mass
+        value="8.05805297133872" />
+      <inertia
+        ixx="0.249372051253057"
+        ixy="7.08505866853268E-06"
+        ixz="3.41918219516601E-07"
+        iyy="0.014099007394327"
+        iyz="-1.30075925000752E-06"
+        izz="0.247448935195863" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/armL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/armCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="armJ"
+    type="revolute">
+    <origin
+      xyz="0 0.064761 0.073446"
+      rpy="0 0 3.1416" />
+    <parent
+      link="shoulderL" />
+    <child
+      link="armL" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.2832"
+      upper="6.2832"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="forearmL">
+    <inertial>
+      <origin
+        xyz="-0.168925084640682 -8.39959848151452E-07 -0.0601578495410143"
+        rpy="0 0 0" />
+      <mass
+        value="2.84602254198874" />
+      <inertia
+        ixx="0.00346585685019577"
+        ixy="1.16211576894201E-06"
+        ixz="0.0040818845256605"
+        iyy="0.0634036027441648"
+        iyz="1.90865918816879E-07"
+        izz="0.0627854236863198" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/forearmL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/forearmCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="forearmJ"
+    type="revolute">
+    <origin
+      xyz="0 -0.425 0"
+      rpy="0 0 1.5708" />
+    <parent
+      link="armL" />
+    <child
+      link="forearmL" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1415"
+      upper="3.1415"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="wOneL">
+    <inertial>
+      <origin
+        xyz="-0.0022446374252687 0.00128668575591417 0.0415321538894978"
+        rpy="0 0 0" />
+      <mass
+        value="1.36993326838497" />
+      <inertia
+        ixx="0.00194931842319915"
+        ixy="-0.000187065030467623"
+        ixz="-4.69931822250914E-05"
+        iyy="0.0021658969864264"
+        iyz="2.64830699410445E-05"
+        izz="0.0014284490884973" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wOneL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wOneCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wOneJ"
+    type="revolute">
+    <origin
+      xyz="-0.3922 0 0"
+      rpy="0 0 -2.618" />
+    <parent
+      link="forearmL" />
+    <child
+      link="wOneL" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.2832"
+      upper="6.2832"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="wTwoL">
+    <inertial>
+      <origin
+        xyz="-0.0458878909262066 0.00395720128917426 -9.43575202311909E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.541825526288565" />
+      <inertia
+        ixx="0.000611135996906127"
+        ixy="-1.06392279827128E-05"
+        ixz="2.29265133595581E-07"
+        iyy="0.000494076697793561"
+        iyz="-1.14903831324564E-07"
+        izz="0.00070807409235973" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wTwoL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wTwoCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wTwoJ"
+    type="revolute">
+    <origin
+      xyz="0.040097 -0.02315 0.059854"
+      rpy="-1.5708 0 2.618" />
+    <parent
+      link="wOneL" />
+    <child
+      link="wTwoL" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-6.2832"
+      upper="6.2832"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="wThreeL">
+    <inertial>
+      <origin
+        xyz="-6.93049424423494E-09 -6.01279870116045E-07 -0.0253985051284591"
+        rpy="0 0 0" />
+      <mass
+        value="0.222634905522812" />
+      <inertia
+        ixx="0.00012567915127823"
+        ixy="-4.72649773664747E-11"
+        ixz="1.33897769533082E-11"
+        iyy="0.000125618563752787"
+        iyz="1.4405840280441E-07"
+        izz="0.000154531015834474" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wThreeL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://UR5_URDF/meshes/wThreeCol.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wThreeJ"
+    type="revolute">
+    <origin
+      xyz="-0.0534 -0.0457 0"
+      rpy="1.5708 1.5708 0" />
+    <parent
+      link="wTwoL" />
+    <child
+      link="wThreeL" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.2832"
+      upper="6.2832"
+      effort="150"
+      velocity="1.5708" />
+    <calibration
+      rising="0"
+      falling="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.01" />
+    <safety_controller
+      soft_upper_limit="0"
+      soft_lower_limit="0"
+      k_position="0"
+      k_velocity="0" />
+  </joint>
+</robot>
