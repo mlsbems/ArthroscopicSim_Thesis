@@ -1,7 +1,7 @@
 ﻿## ArthroscopicSim_Thesis
-Title: Developing a Digital Twin for Robotic Arthroscopic Knee Surgery
-Author: Minh Thang Pham
-Institution: University of New South Wales (UNSW)
+Title: Developing a Digital Twin for Robotic Arthroscopic Knee Surgery  
+Author: Minh Thang Pham  
+Institution: University of New South Wales (UNSW)  
 Year: 2025
 
 ---
@@ -41,8 +41,14 @@ ArthroscopicSim_Thesis
 ---
 
 ## Usage
-Extract and run .exe files in programs
+Extract and run .exe files in programs  
 NOTE: Touch Device must be set up and connected beforehand through Touch Smart Setup before opening a program
 
 
 --- 
+
+## Inside Scenario
+[![Arthroscopic Twin - Inside Scenario](https://img.youtube.com/vi/Z7jcjig0wdE/0.jpg)](https://www.youtube.com/watch?v=Z7jcjig0wdE)
+
+## Outside Scenario
+[![Arthroscopic Twin - Inside Scenario](https://img.youtube.com/vi/dD8-KMLMflk/0.jpg)](https://www.youtube.com/watch?v=dD8-KMLMflk)
